@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* @import "@fontsource-variable/geist";
+@import "@fontsource-variable/ubuntu-sans-mono/wght.css"; */
+
+@import "@fontsource-variable/roboto/wght.css";
+
+@custom-variant dark (&:is(.dark *));
+
+body {
+  font-family: "Roboto Variable", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+}
+a,
+button {
+  cursor: pointer;
+}
+/* Chrome, Safari, Edge, and Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
